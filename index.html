@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <title>Portfolio</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="nav-container">
+        <h2>PORTFOLIO</h2>
+
+        <div class="menu" onclick="openMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+          <div class="close" onclick="closeMenu()">
+            <i class="fa-solid fa-xmark"></i>
+          </div>
+
+          <a href="#">HOME</a>
+          <a href="#">ABOUT</a>
+          <a href="#">SERVICE</a>
+          <a href="#">PROJECT</a>
+          <a href="#">CONTACT</a>
+        </div>
+
+        <button id="themeToggle">🌙</button>
+      </div>
+
+      <div class="hero-container">
+        <div class="box1">
+          <h3>Hi, I'm</h3>
+          <h1>Muhammad Shayan</h1>
+          <h1>Frontend Developer</h1>
+
+          <p>
+            I am a frontend developer skilled in HTML, CSS, JavaScript, React,
+            and Tailwind, creating responsive and modern UI.
+          </p>
+
+          <button>View Work</button>
+        </div>
+
+        <div class="box2">
+          <div class="img-sec">
+            <img src="my pic.png" alt="profile" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <header>
+      <div class="about-container">
+        <div class="box3">
+          <div class="img-sec">
+            <img src="my pic.png" alt="profile" />
+          </div>
+        </div>
+
+        <div class="box4">
+          <h1>About Us</h1>
+          <h2>Frontend Developer</h2>
+          <p>
+            I am a frontend developer skilled in HTML, CSS, JavaScript, React,
+            and Tailwind, creating responsive and modern UI.
+          </p>
+          <button>View Work</button>
+        </div>
+      </div>
+    </header>
+
+    <header>
+      <div class="Service-container">
+        <h1>Our Services</h1>
+        <div class="boxes">
+          <div class="b-1">
+            <i class="fa-solid fa-code"></i>
+            <h1>Web Development</h1>
+            <p>
+              Build responsive and modern websites HTML, CSS, JavaScript and
+              REACT.
+            </p>
+            <button>Read More</button>
+          </div>
+
+          <div class="b-1">
+            <i class="fa-brands fa-react"></i>
+            <h1>Frontend Development</h1>
+            <p>
+              Creating fast and interactive user interfaces is using React.js
+              and modern tools.
+            </p>
+            <button>Read More</button>
+          </div>
+
+          <div class="b-1">
+            <i class="fa-solid fa-marker"></i>
+            <h1>UI / Responsive Design</h1>
+            <p>
+              Designing clean and mobile-friendly layouts using Tailwind CSS.
+            </p>
+            <button>Read More</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <header>
+      <div class="project-container">
+        <h1>Project</h1>
+        <div class="project-boxes">
+
+          <div class="pro-1">
+            <img src="netflix clone pic.jpg" alt="My Project" />
+            <a href="" target="_blank">
+            <button>See More</button>
+            </a>
+          </div>
+
+          <div class="pro-1">
+            <img src="ecommerce pic.jpg" alt="My Project" />
+            <a href="" target="_blank">
+              <button>See More</button>
+            </a>
+          </div>
+
+          <div class="pro-1">
+           <img src="calculator.jpg" alt="My Project" />
+            <a href="" target="_blank">
+              <button>See More</button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="contact-container" id="contact">
+      <h1>Contact <span>Me</span></h1>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <p>shayanshk221@gmail.com</p>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <p>+92 3358573500</p>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Hyderabad, Pakistan</p>
+          </div>
+
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
